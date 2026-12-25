@@ -24,11 +24,15 @@ configs:
 
 # {{title}}
 
-[![Docs](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml)
+[![Docs](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml)
 
-[![HF publication (gated)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml)
+[![HF CD](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml)
 
-[![Dataset validation](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml)
+[![Dataset validation](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml)
+[![Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/TingshuoDong/chinese-internet-and-ict-reports-qa-dataset)
+[![Dataset version](https://img.shields.io/badge/version-{{version}}-315b4a)](release_metadata.json)
+[![Gold records](https://img.shields.io/badge/gold%20records-{{recordCount}}-315b4a)](GOLD_SELECTION_REPORT.json)
+[![License record-level](https://img.shields.io/badge/License-record--level-8a6d3b)](LICENSES.md)
 
 **Release:** {{version}} · **Language:** Chinese · **Gold subset:** {{recordCount}} records
 

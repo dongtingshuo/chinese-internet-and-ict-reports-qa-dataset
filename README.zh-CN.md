@@ -1,10 +1,14 @@
 # 中文互联网与 ICT 报告问答数据集
 
-[![Docs](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml)
+[![Docs](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml)
 
-[![HF publication (gated)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml)
+[![HF CD](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml)
 
-[![Dataset validation](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml)
+[![Dataset validation](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml)
+[![Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/TingshuoDong/chinese-internet-and-ict-reports-qa-dataset)
+[![Dataset version](https://img.shields.io/badge/version-v2.2.0-315b4a)](release_metadata.json)
+[![Gold records](https://img.shields.io/badge/gold%20records-2,355-315b4a)](GOLD_SELECTION_REPORT.json)
+[![License record-level](https://img.shields.io/badge/License-record--level-8a6d3b)](LICENSES.md)
 
 **版本：** v2.2.0 · **语言：** 中文 · **Gold 子集：** 2,355 条
 
