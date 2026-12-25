@@ -1,5 +1,11 @@
 # 中文互联网与 ICT 报告问答数据集
 
+[![Docs](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml)
+
+[![HF publication (gated)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml)
+
+[![Dataset validation](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml)
+
 **版本：** v2.2.0 · **语言：** 中文 · **Gold 子集：** 2,355 条
 
 本版把旧数据中通过门槛的记录与 80 条通过复核的新 ID 替代题合并为一个数据集。正式数据文件只收录满足本版 Gold 子集门槛的记录；未通过的替代题不进入活动数据文件。

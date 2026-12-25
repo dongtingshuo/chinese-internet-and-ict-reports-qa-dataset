@@ -6,6 +6,11 @@ on:
   push:
     branches: [main]
     paths:
+      - 'docs/project-docs.json'
+      - 'docs/readme-templates/**'
+      - 'scripts/render_project_docs.py'
+      - 'scripts/refresh_docs_hashes.py'
+      - 'scripts/validate_doc_facts.py'
       - 'README.md'
       - 'README.zh-CN.md'
       - 'LICENSE'
@@ -58,6 +63,9 @@ jobs:
           python-version: '3.12'
       - name: Validate and stage exact files
         run: |
+          python scripts/render_project_docs.py
+          python scripts/render_project_docs.py --check
+          python scripts/validate_doc_facts.py
           python scripts/validate_v2_2_release.py
           mkdir -p hf-stage
           test -f README.md && test ! -L README.md
@@ -139,6 +147,9 @@ jobs:
           mkdir -p hf-stage/$(dirname manifest.json)
           cp manifest.json hf-stage/manifest.json
           cp SHA256SUMS hf-stage/SHA256SUMS
+          (cd hf-stage && sha256sum -c SHA256SUMS)
+          cp docs/generated/hf-dataset/README.md hf-stage/README.md
+          python scripts/refresh_docs_hashes.py hf-stage
           (cd hf-stage && sha256sum -c SHA256SUMS)
 
       - name: Install supported Hugging Face CLI

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "values": {
+    "title": "Chinese Internet and ICT Reports QA Dataset",
+    "titleZh": "中文互联网与 ICT 报告问答数据集",
+    "version": "v2.2.0",
+    "recordCount": "2,355",
+    "trainCount": "1,573",
+    "validationCount": "372",
+    "testCount": "410",
+    "reportCount": "61",
+    "familyCount": "20",
+    "organizations": "10",
+    "retainedCount": "2,275",
+    "replacementCount": "80",
+    "candidateRejected": "140"
+  },
+  "outputs": [
+    {
+      "template": "docs/readme-templates/README.md.in",
+      "output": "README.md"
+    },
+    {
+      "template": "docs/readme-templates/README.zh-CN.md.in",
+      "output": "README.zh-CN.md"
+    },
+    {
+      "template": "docs/readme-templates/README.hf.md.in",
+      "output": "docs/generated/hf-dataset/README.md"
+    }
+  ]
+}

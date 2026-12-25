@@ -24,6 +24,12 @@ configs:
 
 # Chinese Internet and ICT Reports QA Dataset
 
+[![Docs](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/docs.yml)
+
+[![HF publication (gated)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/publish-hf-dataset.yml)
+
+[![Dataset validation](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml/badge.svg)](https://github.com/dongtingshuo/chinese-internet-and-ict-reports-qa-dataset/actions/workflows/validate-dataset.yml)
+
 **Release:** v2.2.0 · **Language:** Chinese · **Gold subset:** 2,355 records
 
 This release combines passing records from the earlier corpus with 80 new-ID, human-adjudicated replacements. It is one unified dataset. Only records that pass the documented Gold-subset gates appear in the active data files.
