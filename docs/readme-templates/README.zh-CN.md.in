@@ -10,6 +10,14 @@
 [![Gold records](https://img.shields.io/badge/gold%20records-{{recordCount}}-315b4a)](GOLD_SELECTION_REPORT.json)
 [![License record-level](https://img.shields.io/badge/License-record--level-8a6d3b)](LICENSES.md)
 
+![Language](https://img.shields.io/badge/Language-Chinese-334155?style=flat)
+![Task](https://img.shields.io/badge/Task-Source--grounded%20QA-334155?style=flat)
+[![Format](https://img.shields.io/badge/Format-JSONL-334155?style=flat)](schema.json)
+[![Source reports](https://img.shields.io/badge/Source%20reports-{{reportCount}}-334155?style=flat)](sources.json)
+[![Publishers](https://img.shields.io/badge/Publishers-{{organizations}}-334155?style=flat)](sources.json)
+[![Splits](https://img.shields.io/badge/Splits-Train%20%2F%20Dev%20%2F%20Test-334155?style=flat)](SPLIT_POLICY.md)
+[![Integrity](https://img.shields.io/badge/Integrity-SHA--256-334155?style=flat)](SHA256SUMS)
+
 **版本：** {{version}} · **语言：** 中文 · **Gold 子集：** {{recordCount}} 条
 
 本版把旧数据中通过门槛的记录与 {{replacementCount}} 条通过复核的新 ID 替代题合并为一个数据集。正式数据文件只收录满足本版 Gold 子集门槛的记录；未通过的替代题不进入活动数据文件。

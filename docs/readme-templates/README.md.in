@@ -34,6 +34,14 @@ configs:
 [![Gold records](https://img.shields.io/badge/gold%20records-{{recordCount}}-315b4a)](GOLD_SELECTION_REPORT.json)
 [![License record-level](https://img.shields.io/badge/License-record--level-8a6d3b)](LICENSES.md)
 
+![Language](https://img.shields.io/badge/Language-Chinese-334155?style=flat)
+![Task](https://img.shields.io/badge/Task-Source--grounded%20QA-334155?style=flat)
+[![Format](https://img.shields.io/badge/Format-JSONL-334155?style=flat)](schema.json)
+[![Source reports](https://img.shields.io/badge/Source%20reports-{{reportCount}}-334155?style=flat)](sources.json)
+[![Publishers](https://img.shields.io/badge/Publishers-{{organizations}}-334155?style=flat)](sources.json)
+[![Splits](https://img.shields.io/badge/Splits-Train%20%2F%20Dev%20%2F%20Test-334155?style=flat)](SPLIT_POLICY.md)
+[![Integrity](https://img.shields.io/badge/Integrity-SHA--256-334155?style=flat)](SHA256SUMS)
+
 **Release:** {{version}} · **Language:** Chinese · **Gold subset:** {{recordCount}} records
 
 This release combines passing records from the earlier corpus with {{replacementCount}} new-ID, human-adjudicated replacements. It is one unified dataset. Only records that pass the documented Gold-subset gates appear in the active data files.
