@@ -1,0 +1,32 @@
+name: Validate dataset
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dataset-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify committed release checksums
+        run: sha256sum --check SHA256SUMS
+      - name: Validate active Gold release
+        run: python scripts/validate_v2_2_release.py
+      - name: Verify regenerated release checksums
+        run: sha256sum --check SHA256SUMS
