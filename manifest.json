@@ -14,11 +14,11 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "6de7e49a7c96f0086f98fe88bf49fb62ff8714ded7463461d38ff0747aa5cad7"
+      "sha256": "be0bba947ffc223672e466284889ab70e95ad15ae9f46575bc9e16fa19d1b387"
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "5a4f9b8ed820867d823837baa1c8c91c8dc873717ca3bfc7279afbf83476c3d4"
+      "sha256": "7ee1d9ae6cc912127d663208347900fc6eee0ee5b4e89f012f41e1d443a77f67"
     },
     {
       "path": "CITATION.cff",
